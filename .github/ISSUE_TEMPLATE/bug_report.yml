@@ -1,0 +1,35 @@
+name: Bug report / Звіт про помилку
+description: Report a local ElectroS integration problem without private telemetry.
+body:
+  - type: markdown
+    attributes:
+      value: Do not attach raw WebSocket frames, passwords or complete HA configuration. Station frames may contain private Wi-Fi settings. Controls in 0.2.0b1 are experimental.
+  - type: input
+    id: versions
+    attributes:
+      label: Integration and Home Assistant versions
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Station model and firmware, if known
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Monitoring only
+        - Experimental controls enabled
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted error text and reproduction steps
