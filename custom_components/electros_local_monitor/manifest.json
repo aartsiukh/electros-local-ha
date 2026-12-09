@@ -1,0 +1,14 @@
+{
+  "domain": "electros_local_monitor",
+  "name": "ElectroS Local",
+  "version": "0.2.0b1",
+  "config_flow": true,
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "codeowners": [
+    "@aartsiukh"
+  ],
+  "documentation": "https://github.com/aartsiukh/electros-local-ha",
+  "issue_tracker": "https://github.com/aartsiukh/electros-local-ha/issues"
+}

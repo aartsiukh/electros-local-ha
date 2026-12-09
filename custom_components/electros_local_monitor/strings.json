@@ -1,0 +1,58 @@
+{
+  "title": "ElectroS Local",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Local ElectroS connection",
+        "description": "Read local telemetry. Controls are experimental and disabled by default.",
+        "data": {
+          "host": "Station IPv4 address",
+          "interval": "Poll interval (seconds)",
+          "enable_control": "Enable experimental controls"
+        }
+      },
+      "control": {
+        "title": "Confirm experimental charging controls",
+        "description": "Real charger control has not yet been validated. Set a maximum permitted current for your station and circuit. No charging command is sent by this form.",
+        "data": {
+          "max_amps": "Maximum permitted current (A)",
+          "confirm_control": "I explicitly enable experimental charging controls"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot read local station telemetry. Check its IP and local network.",
+      "confirmation_required": "Explicit confirmation is required to enable controls.",
+      "host_change": "Changing host here is not supported. Restore its reserved DHCP address or add a new integration entry."
+    },
+    "abort": {
+      "already_configured": "Station already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Local ElectroS connection",
+        "description": "Read local telemetry. Controls are experimental and disabled by default.",
+        "data": {
+          "host": "Station IPv4 address",
+          "interval": "Poll interval (seconds)",
+          "enable_control": "Enable experimental controls"
+        }
+      },
+      "control": {
+        "title": "Confirm experimental charging controls",
+        "description": "Real charger control has not yet been validated. Set a maximum permitted current for your station and circuit. No charging command is sent by this form.",
+        "data": {
+          "max_amps": "Maximum permitted current (A)",
+          "confirm_control": "I explicitly enable experimental charging controls"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot read local station telemetry. Check its IP and local network.",
+      "confirmation_required": "Explicit confirmation is required to enable controls.",
+      "host_change": "Changing host here is not supported. Restore its reserved DHCP address or add a new integration entry."
+    }
+  }
+}
