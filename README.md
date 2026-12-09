@@ -85,6 +85,6 @@ python3 -m unittest discover -s tests -v
 
 ## Джерела та подяки
 
-Дослідження почалося з [Huuungry/deye-web-ui](https://github.com/Huuungry/deye-web-ui) та [podzolkov/electros-ev-ha-from-andriy](https://github.com/podzolkov/electros-ev-ha-from-andriy). Формат локального обміну додатково звірено з кодом штатної сторінки ElectroS WiFi. Це окрема реалізація локальної інтеграції, не офіційний продукт ElectroS.
+Дослідження почалося з [Huuungry/deye-web-ui](https://github.com/Huuungry/deye-web-ui) та [podzolkov/electros-ev-ha-from-andriy](https://github.com/podzolkov/electros-ev-ha-from-andriy). Коди offline 7/77 враховані також за [PR #2 від nitogel](https://github.com/podzolkov/electros-ev-ha-from-andriy/pull/2); код 32 означає перевищення струму. Це суміснісна обробка; код 77 на нашій локальній станції окремо не відтворювався. Формат локального обміну додатково звірено з кодом штатної сторінки ElectroS WiFi. Це окрема реалізація локальної інтеграції, не офіційний продукт ElectroS.
 
 Ліцензія MIT, див. [LICENSE](LICENSE).

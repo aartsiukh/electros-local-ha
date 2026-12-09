@@ -2,6 +2,7 @@
 
 ## 0.2.0b1 — local controls preview
 
+- Treat status codes 7 and 77 as offline; preserve overcurrent status 32 (see upstream PR #2 by nitogel).
 - Local telemetry with no cloud credentials, five sensors, 30-second polling by default.
 - Optional charging switch and target-current number; absent unless controls are explicitly enabled.
 - A separate control confirmation form and user-specified maximum current.
