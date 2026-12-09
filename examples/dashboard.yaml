@@ -1,0 +1,27 @@
+# Приклад картки. Звірте entity_id зі своїми датчиками.
+type: vertical-stack
+cards:
+  - type: tile
+    entity: sensor.electros_avtomobil_moshchnost_zariadki
+    name: Потужність заряджання
+    icon: mdi:ev-station
+  - type: entities
+    title: Автомобіль · ElectroS
+    show_header_toggle: false
+    entities:
+      - entity: sensor.electros_avtomobil_status
+        name: Статус
+      - entity: sensor.electros_avtomobil_moshchnost_zariadki
+        name: Потужність
+      - entity: sensor.electros_avtomobil_tok_zariadki
+        name: Струм
+      - entity: sensor.electros_avtomobil_napriazhenie
+        name: Напруга
+      - entity: sensor.electros_avtomobil_schetchik_energii_stantsii
+        name: Лічильник енергії станції
+  - type: history-graph
+    title: Споживання автомобіля · 6 годин
+    hours_to_show: 6
+    entities:
+      - entity: sensor.electros_avtomobil_moshchnost_zariadki
+        name: Автомобіль
