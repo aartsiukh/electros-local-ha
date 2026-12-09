@@ -12,7 +12,7 @@ import struct
 SUPPORTED_AMPS = tuple(range(6, 33, 2))
 STATUS = {0: "waiting", 1: "connected", 2: "charging", 3: "charging_fault",
           4: "blocked", 5: "low_voltage", 6: "communication_fault", 7: "offline",
-          16: "leakage_fault", 32: "overcurrent", 64: "diode_fault"}
+          16: "leakage_fault", 32: "overcurrent", 64: "diode_fault", 77: "offline"}
 
 
 class CommandUnconfirmed(Exception):
@@ -37,7 +37,7 @@ def parse_telemetry(payload: str) -> dict:
     configured = number(7, 0, 100)
     if not code.is_integer() or not configured.is_integer():
         raise ValueError("Invalid discrete telemetry")
-    return {"status_code": int(code), "status": STATUS.get(int(code), "unknown"),
+    return {"online": int(code) not in (7, 77), "status_code": int(code), "status": STATUS.get(int(code), "unknown"),
             "configured_current": int(configured), "current": number(9, 0, 1000)/10,
             "voltage": number(10, 0, 500), "energy": number(11, 0, 1e15)/1e6,
             "power": number(12, 0, 1e7)/10}

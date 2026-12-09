@@ -20,6 +20,10 @@ class ElectroSChargingSwitch(CoordinatorEntity, SwitchEntity):
         self._attr_device_info = {"identifiers": {(DOMAIN, coordinator.host)}}
 
     @property
+    def available(self):
+        return super().available and self.coordinator.data.get("status_code") not in (7, 77)
+
+    @property
     def is_on(self):
         return self.coordinator.data["status_code"] == 2
 

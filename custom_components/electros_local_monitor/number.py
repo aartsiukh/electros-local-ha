@@ -25,6 +25,10 @@ class ElectroSCurrentNumber(CoordinatorEntity, NumberEntity):
         self._attr_device_info = {"identifiers": {(DOMAIN, coordinator.host)}}
 
     @property
+    def available(self):
+        return super().available and self.coordinator.data.get("status_code") not in (7, 77)
+
+    @property
     def native_value(self):
         return self.coordinator.target_amps
 

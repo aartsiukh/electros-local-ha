@@ -36,7 +36,7 @@ class ElectroSSensor(CoordinatorEntity, SensorEntity):
 
     @property
     def available(self):
-        return super().available and self.coordinator.data.get("status_code") != 7
+        return super().available and self.coordinator.data.get("status_code") not in (7, 77)
 
     @property
     def native_value(self):
